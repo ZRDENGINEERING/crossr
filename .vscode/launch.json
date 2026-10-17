@@ -1,0 +1,40 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "crossr: select",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main_crossr.py",
+            "args": ["select"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "crossr: crossings",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main_crossr.py",
+            "args": ["crossings"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "crossr: lines",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/main_crossr.py",
+            "args": ["lines"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "crossr: update from zip",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/update_crossr.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
